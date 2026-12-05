@@ -1,6 +1,9 @@
 # ficheiros do macOS
 .DS_Store
 
+# definições do IDE
+.idea/
+
 # Node modules — nunca devem ir para o repo
 node_modules/
 
