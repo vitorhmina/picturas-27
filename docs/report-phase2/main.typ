@@ -16,10 +16,10 @@
   subtitle: "Diagnóstico, decisões arquiteturais e avaliação",
   group: "Grupo PL5-G6",
   authors: (
-    (name: "João Bernardo", number: "pg65418"),
-    (name: "Nuno Silva", number: "pg64011"),
-    (name: "Vicente Silva", number: "pg64042"),
-    (name: "Vítor Mina", number: "pg64044"),
+    (name: "João Bernardo"),
+    (name: "Nuno Silva"),
+    (name: "Vicente Silva"),
+    (name: "Vítor Mina"),
   ),
   "Novembro, 2026",
 )
