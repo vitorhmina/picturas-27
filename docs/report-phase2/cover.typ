@@ -5,7 +5,7 @@
     gutter: 10pt,
     ..authors.map(it => [
       #text(size: 11pt, weight: "bold", it.name)
-      #text(size: 11pt, it.number)
+      #text(size: 11pt, it.at("number", default: ""))
     ]),
   )
 
